@@ -42,7 +42,7 @@ noexcept
   memoryPool.currentBlock_ = nullptr;
   currentSlot_ = memoryPool.currentSlot_;
   lastSlot_ = memoryPool.lastSlot_;
-  freeSlots_ = memoryPool.freeSlots;
+  freeSlots_ = memoryPool.freeSlots_;
 }
 
 
@@ -65,7 +65,7 @@ noexcept
     std::swap(currentBlock_, memoryPool.currentBlock_);
     currentSlot_ = memoryPool.currentSlot_;
     lastSlot_ = memoryPool.lastSlot_;
-    freeSlots_ = memoryPool.freeSlots;
+    freeSlots_ = memoryPool.freeSlots_;
   }
   return *this;
 }

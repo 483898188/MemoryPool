@@ -3,6 +3,7 @@
 
 #include <climits>
 #include <cstddef>
+#include <cstdint>
 
 template <typename T, size_t BlockSize = 4096>
 class MemoryPool
